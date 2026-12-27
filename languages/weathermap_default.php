@@ -23,6 +23,9 @@ $dictionary = array(
 'OW_WIND_FULL_WNW' => 'West-North-West',
 'OW_WIND_FULL_NW' => 'North-West',
 'OW_WIND_FULL_NNW' => 'North-North-West',
+'WEATHERMAP_API_KEY' => 'API KEY:',
+'WEATHERMAP_USE_IN_TEMPLATES' => 'Use in templates:',
+'WEATHERMAP_USE_IN_CODE' => 'Use in code:',
 
 /* end module names */
 );

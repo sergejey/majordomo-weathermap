@@ -23,6 +23,9 @@ $dictionary = array(
 'OW_WIND_FULL_WNW' => 'Западо-Северо-Запад',
 'OW_WIND_FULL_NW' => 'Северо-Запад',
 'OW_WIND_FULL_NNW' => 'Северо-Северо-Запад',
+'WEATHERMAP_API_KEY' => 'API-ключ:',
+'WEATHERMAP_USE_IN_TEMPLATES' => 'Использование в шаблонах:',
+'WEATHERMAP_USE_IN_CODE' => 'Использование в коде:',
 
 /* end module names */
 );
